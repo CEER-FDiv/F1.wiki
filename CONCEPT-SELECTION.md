@@ -1,4 +1,4 @@
-## Task 1-Assign weights to the objectives
+## Activity 3.1-Assign weights to the objectives
 
 |Objectives|Weights|
 |----------|-------|
@@ -8,7 +8,7 @@
 |Automation|5|
 |Cost|2|
 
-## Task 2:Write pugh chart for 4 alternative designs 
+## Activity 2:Write pugh chart for 4 alternative designs 
 
 |Design objectives|Weights|Design 1|Design 2|Design 3|Design 4|
 |-----------------|-------|---------------|--------|--------|--------|
