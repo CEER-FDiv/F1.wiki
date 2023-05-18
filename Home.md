@@ -1,1 +1,1 @@
-Welcome to the F1 wiki!
+# INNOVATIVE TOY (WITH LAUNCHING MECHANISM).
