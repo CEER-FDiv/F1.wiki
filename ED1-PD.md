@@ -27,7 +27,7 @@ Toy company is in need of an innovative toy for children to be made,which involv
 |04.|Number of balls to be launched|One|
 |05.|Materials to be used|Acrylic sheet|
 
-## Identifying Client's Objectives
+## 1.3 Identifying Client's Objectives
 
 |SL.NO|Objectives|
 |-----|----------|
@@ -40,7 +40,7 @@ Toy company is in need of an innovative toy for children to be made,which involv
 Design a semi automatic toy ,which is able to launch the ball,it should be user friendly and portable.
 
 
-## Identifying constraints:
+## 1.4 Identifying constraints:
 
 |SL.NO|Constraints|
 |-----|-----------|
